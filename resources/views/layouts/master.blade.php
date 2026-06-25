@@ -1,3 +1,6 @@
+{{-- resources/views/layouts/master.blade.php --}}
+
+
 <!DOCTYPE html>
 <html lang="id">
 
@@ -10,11 +13,9 @@
 
     {{-- Title: bisa di-override per halaman --}}
     <title>
-        @yield('title', 'Toko App')- {{ config('app.name') }}
+        @yield('title', 'Toko App') — {{ config('app.name') }}
     </title>
-
-
-    {{-- CSS --}}
+   {{-- CSS --}}
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -169,7 +170,7 @@
 
                             <span class="d-none d-md-inline">
                                 {{ auth()->user()->name }}
-                            </span>
+                         </span>
                         </button>
 
 
@@ -251,7 +252,7 @@
             @if (session($key))
                 <div
                     class="alert alert-{{ $class }} alert-dismissible fade show shadow-sm border-0 mb-3"
-                    role="alert"
+                   role="alert"
                 >
                     <i class="bi bi-{{
                         $key === 'success'
@@ -313,7 +314,7 @@
     {{-- JS --}}
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     {{-- Tambahan JS per halaman --}}
     @stack('scripts')
 

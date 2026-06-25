@@ -30,7 +30,7 @@ class ProductController extends Controller
             ->when($categoryId,
                 fn ($q) => $q->where('category_id', $categoryId))
             ->orderBy($sortBy, $sortOrder)
-            ->paginate(10)
+            ->paginate(5)
             ->withQueryString();
 
 
